@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es" class="h-100">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Organización</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body class="bg-light d-flex flex-column h-100"> 
+    <nav class="navbar navbar-expand-lg custom-header py-3 alig-items-start">
+        <div class="container">
+            
+        <!-- Botón menú responsivo para móviles -->
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" style="filter: invert(1)"></span>
+            </button>
+
+            <!-- Menú derecho -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-2 mt-3 mt-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link custom-nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link custom-nav-link active" href="#">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link custom-nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link custom-nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle custom-nav-link" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Más
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="blog.html">Blog Literario</a></li>
+                            <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. SECCIÓN PRINCIPAL-->
+    <main class="container my-5 flex-shrink-0">
+      
+        <!-- Título Principal -->
+        <header class="text-center mb-5">
+            <h1 class="display-4 text-dark fw-normal">Nuestra Organización</h1>
+        </header>
+
+        <!-- Bloque de Contenido Superior -->
+        <section class="row g-4 mb-5">
+            <!-- Columna Izquierda -->
+            <article class="col-12 col-md-4">
+                <div class="list-group mb-4 shadow-sm">
+                    <button type="button" class="list-group-item list-group-item-action active bg-primary border-primary py-3">Historia</button>
+                    <button type="button" class="list-group-item list-group-item-action py-3">Visión</button>
+                    <button type="button" class="list-group-item list-group-item-action py-3">Filosofía</button>
+                </div>
+
+                <button class="btn btn-primary w-100 py-2 mb-3 fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseIndependiente" aria-expanded="true" aria-controls="collapseIndependiente">
+                    Leer más info (Libros)
+                </button>
+
+                <div class="collapse show" id="collapseIndependiente">
+                    <div class="card card-body text-secondary border-secondary-subtle">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deleniti dolores vel excepturi sit similique accusamus harum quibusdam, repudiandae nemo quos aliquam dignissimos hic, tempore recusandae a esse sed quam! Necessitatibus?
+                    </div>
+                </div>
+            </article>
+
+            <!-- Columna Derecha -->
+            <article class="col-12 col-md-8">
+                <div class="scroll-box p-4 shadow-sm">
+                    <h2 class="h3 mb-3 text-dark">Historia</h2>
+                    <p class="text-muted">Nuestra empresa fue fundada con los principios de Aristoteles, nos dedicamos a crear un espacio interactivo para que nuestros usuarios puedan dialogar y discutir sobre sus conocimientos.</p>
+                    <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    <p class="text-muted">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                    
+                    <h2 class="h3 mt-4 mb-3 text-dark">Visión</h2>
+                    <p class="text-muted">Llevar conocimientos sobre el arte de la filosofia ya sea antigua o moderna, a las personas que sientan amor a la lectura.</p>
+
+                    <h2 class="h3 mb-3 text-dark">Filosofia</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Culpa sapiente ullam mollitia rerum tempora sunt repellat, nihil, qui explicabo accusamus sequi necessitatibus nobis. Iure officiis accusamus, cum incidunt reiciendis quod esse unde a voluptatum. Obcaecati numquam impedit quam inventore quasi?</p>
+                </div>
+            </article>
+        </section>
+
+        <hr class="my-5 opacity-25">
+
+        <section class="mb-5 pb-4">
+            <h2 class="h3 mb-4 text-dark fw-normal">Preguntas Frecuentes </h2>
+
+            <div class="accordion shadow-sm" id="accordionEjemplo">
+                <!-- Elemento 1 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button bg-primary-subtle text-primary fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            ¿Qué es la filosofia?
+                        </button>
+                    </h3>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionEjemplo">
+                        <div class="accordion-body text-dark">
+                            <strong>La filosofía (del griego amor a la sabiduría)</strong>  es una disciplina que busca comprender los aspectos más fundamentales de la realidad, el conocimiento, la existencia, la moral y la mente humana a través del razonamiento lógico y crítico, en lugar de apoyarse en dogmas o creencias ciegas.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Elemento 2 -->
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            ¿Cual es la paradoja filosofica más debatida?
+                        </button>
+                    </h3>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionEjemplo">
+                        <div class="accordion-body text-muted">
+                            No hay una sola respuesta definitiva, pero si le preguntas a la mayoría de los filósofos, la Paradoja del Barco de Teseo (sobre la identidad) y la Paradoja del Mentiroso (sobre la lógica) compiten por el primer puesto.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white pt-4 pb-3 border-top border-secondary mt-auto">
+        <div class="container">
+            <div class="row align-items-center text-center text-md-start">
+                <div class="col-12 col-md-4 mb-2 mb-md-0">
+                    <p class="small mb-0 opacity-75">Curso de Diseño y Desarrollo Web</p>
+                </div>
+                <div class="col-12 col-md-4 mb-2 mb-md-0 text-center">
+                    <p class="small mb-0 fw-light">Evaluación Integral Isil © 2026-I</p>
+                </div>
+                <div class="col-12 col-md-4 text-center text-md-end">
+                    <a href="https://www.instagram.com" class="text-white me-3 opacity-75"><i class="bi bi-instagram fs-5"></i></a>
+                    <a href="https://www.youtube.com" class="text-white me-3 opacity-75"><i class="bi bi-youtube fs-5"></i></a>
+                    <a href="https://www.tiktok.com/" class="text-white opacity-75"><i class="bi bi-tiktok fs-5"></i></a>
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+</body>
+</html>
